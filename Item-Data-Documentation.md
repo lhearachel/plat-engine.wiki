@@ -1,5 +1,3 @@
-# Item Data Documentation
-
 Item data in Platinum is composed of a sequence of data points stored in a binary format. This data is packaged into an archive located at `/data/itemtool/itemdata/pl_item_data.narc`. Each file within this archive corresponds to an item within the game, and each file adheres to the following byte-order schema:
 
 1. Price (2-bytes in length)
@@ -29,15 +27,12 @@ To ease the process of editing items, a dump of the item files has been provided
 
 Files in the data directory can be split into a few classifications:
 
-- [Item Data Documentation](#item-data-documentation)
-  - [The Item Data JSON Files](#the-item-data-json-files)
-    - [Extra Raw Data](#extra-raw-data)
-    - [Recovery Items](#recovery-items)
-      - [HP and Status Recovery](#hp-and-status-recovery)
-      - [PP Recovery](#pp-recovery)
-    - [EV and Friendship Items](#ev-and-friendship-items)
-    - [Key Items](#key-items)
-  - [Editing an Existing Item](#editing-an-existing-item)
+- [Extra Raw Data](#extra-raw-data)
+- [Recovery Items](#recovery-items)
+  - [HP and Status Recovery](#hp-and-status-recovery)
+  - [PP Recovery](#pp-recovery)
+- [EV and Friendship Items](#ev-and-friendship-items)
+- [Key Items](#key-items)
 
 We'll go through an example of each to elaborate on the structure.
 
